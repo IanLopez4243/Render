@@ -1,0 +1,372 @@
+<!DOCTYPE html><html lang="es"><head>
+    <meta charset="UTF-8">
+    <title>Guía de Estudio: Información y Lenguajes de Marcas</title>
+    <style>
+        @page { margin: 0; }
+        *, *::before, *::after { box-sizing: border-box; }
+        html, body { margin: 0; padding: 0; }
+        html { background-color: #ffffff; }
+        @media (prefers-color-scheme: dark) {
+            html { background-color: #1f1f1f; }
+        }
+        body { 
+            padding: 24px 0;
+            margin: 0 auto;
+            max-width: 900px !important;
+            border: none !important;
+            background: transparent !important; 
+            font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+            color: #334155;
+            line-height: 1.4;
+        }
+        .page {
+            height: 297mm;
+            margin: 0 auto 12px auto;
+            padding: 18mm 18mm 12mm 18mm;
+            background-color: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.12);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+        @media screen and (max-width: 600px) {
+            body { padding: 16px 0; }
+            .page { margin: 0 auto 8px auto; border: none; padding: 12px 20px; }
+        }
+        .page-content {
+            flex: 1 1 0;
+            min-height: 0;
+            overflow: hidden;
+        }
+        .page-footer {
+            flex-shrink: 0;
+            margin-top: auto;
+            padding-top: 4mm;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 8.5pt;
+            color: #64748b;
+            border-top: 1px solid #e2e8f0;
+        }
+        @media print {
+            *, *::before, *::after {
+                box-shadow: none !important;
+                text-shadow: none !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            body { padding: 0; background: none; }
+            .page {
+                margin: 0;
+                border: none;
+                height: 297mm;
+                break-after: page;
+                page-break-after: always;
+            }
+            .page:last-child { break-after: auto; page-break-after: auto; }
+        }
+        [contenteditable]:focus { outline: none; }
+
+        /* Estilos específicos de contenido */
+        h1 { font-size: 20pt; color: #1e293b; margin: 0 0 6px 0; font-weight: 700; letter-spacing: -0.5px; }
+        h2 { font-size: 13pt; color: #0284c7; margin: 14px 0 6px 0; font-weight: 600; border-bottom: 2px solid #e0f2fe; padding-bottom: 3px; }
+        h3 { font-size: 11pt; color: #334155; margin: 10px 0 4px 0; font-weight: 600; }
+        p { font-size: 10pt; margin: 0 0 6px 0; }
+        ul { margin: 0 0 8px 0; padding-left: 18px; }
+        li { font-size: 10pt; margin-bottom: 3px; }
+        
+        .masthead {
+            background: #f8fafc;
+            border-left: 4px solid #0284c7;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            border-radius: 0 6px 6px 0;
+        }
+        .masthead p { margin: 0; color: #475569; font-size: 9.5pt; }
+
+        .grid-2 {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .col {
+            flex: 1;
+            background: #f8fafc;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0;
+            font-size: 9pt;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 5px 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f5f9;
+            color: #1e293b;
+            font-weight: 600;
+        }
+
+        code, pre {
+            font-family: 'Courier New', Courier, monospace;
+            background: #f1f5f9;
+            padding: 2px 4px;
+            font-size: 8.5pt;
+            border-radius: 3px;
+            color: #0f172a;
+        }
+        pre {
+            padding: 8px;
+            margin: 6px 0;
+            border-left: 3px solid #0284c7;
+            white-space: pre-wrap;
+            word-break: break-all;
+        }
+
+        .callout {
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 6px;
+            padding: 8px 12px;
+            margin: 8px 0;
+        }
+        .callout-title {
+            font-weight: 600;
+            color: #1d4ed8;
+            font-size: 9.5pt;
+            margin-bottom: 2px;
+        }
+    </style>
+<style data-bard-injected="true">
+@media screen {
+    html {
+        background-color: #ffffff;
+    }
+    body {
+        padding: 8px 0 24px 0;
+    }
+}
+@media screen and (prefers-color-scheme: dark) {
+    html {
+        background-color: #1f1f1f;
+    }
+}
+@media screen and (max-width: 600px) {
+    body {
+        padding: 4px 0 16px 0;
+        margin: 0 auto;
+    }
+}
+</style></head>
+<body>
+<div contenteditable="true">
+
+    <!-- PÁGINA 1: Información, Archivos, Codificación y Lenguajes de Marcas -->
+    <section class="page">
+        <div class="page-content">
+            <div class="masthead">
+                <h1>Guía de Estudio: Información y Lenguajes de Marcas</h1>
+                <p>Resumen integral de conceptos sobre archivos, codificación, estructuras y la evolución de los lenguajes de marcas.</p>
+            </div>
+
+            <h2>1. Información, Archivos y Codificación</h2>
+            <p>Para que dos programas compartan información sin errores (por ejemplo, un inventario de aula), necesitan acordar una estructura y utilizar marcas o <strong>metadatos</strong> que aporten contexto y significado a los datos.</p>
+            
+            <div class="grid-2">
+                <div class="col">
+                    <h3>Texto Plano vs. Binarios</h3>
+                    <p>Los archivos de texto plano (como <code>.txt</code> o XML) contienen caracteres editables. Los procesadores de texto (como <code>.docx</code>) guardan formatos e imágenes complejas.</p>
+                </div>
+                <div class="col">
+                    <h3>Codificación (UTF-8)</h3>
+                    <p>Los ordenadores almacenan bytes. <strong>ASCII</strong> no incluía la letra <i>ñ</i>. <strong>Unicode</strong> unificó los idiomas y <strong>UTF-8</strong> es el estándar actual más eficiente y compatible.</p>
+                </div>
+            </div>
+
+            <div class="callout">
+                <div class="callout-title">⚠️ Buena práctica fundamental</div>
+                <p>Guarda siempre los archivos seleccionando explícitamente la codificación <strong>UTF-8</strong>. Escribir <code>encoding=&#34;UTF-8&#34;</code> dentro del código XML no cambia por sí solo la codificación del archivo al guardarlo.</p>
+            </div>
+
+            <h2>2. Los Lenguajes de Marcas</h2>
+            <p>Combinan el contenido con marcas o etiquetas que indican qué es cada dato, cómo se organiza o cómo debe presentarse, separando los datos de su diseño visual.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Tipo</th>
+                        <th style="width: 45%;">Qué describe</th>
+                        <th style="width: 30%;">Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>De presentación</strong></td>
+                        <td>El aspecto visual con el que debe mostrarse el contenido.</td>
+                        <td>RTF</td>
+                    </tr>
+                    <tr>
+                        <td><strong>De procedimiento</strong></td>
+                        <td>Operaciones necesarias para componer documentos y fórmulas.</td>
+                        <td>LaTeX</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Descriptivo / Semántico</strong></td>
+                        <td>La función o la estructura lógica de cada parte de la información.</td>
+                        <td>HTML, SVG, XML</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ligero</strong></td>
+                        <td>Contenido estructurado mediante signos sencillos y fáciles de redactar.</td>
+                        <td>Markdown</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <footer class="page-footer">
+            <span>Lenguajes de Marcas e Interoperabilidad</span>
+            <span>Página 1 de 2</span>
+        </footer>
+    </section>
+
+    <!-- PÁGINA 2: Conceptos Básicos y Evolución -->
+    <section class="page">
+        <div class="page-content">
+            <h2>3. Conceptos Básicos (XML y Estructuras)</h2>
+            <div class="grid-2">
+                <div class="col">
+                    <h3>Etiquetas y Elementos</h3>
+                    <p>En XML, las etiquetas van entre <code>&lt;</code> y <code>&gt;</code>. Todo elemento debe tener su etiqueta de cierre (ej. <code>&lt;titulo&gt;Texto&lt;/titulo&gt;</code>) o vacía (<code>&lt;observaciones/&gt;</code>).</p>
+                    <p>Un <strong>elemento</strong> agrupa las etiquetas y su contenido. La estructura adopta forma de <strong>árbol</strong> (raíz, padres, hijos y hermanos).</p>
+                </div>
+                <div class="col">
+                    <h3>Atributos y Metadatos</h3>
+                    <p>Los <strong>atributos</strong> añaden datos breves dentro de la etiqueta de apertura (ej. <code>codigo=&#34;L001&#34;</code>). Su orden no altera el significado.</p>
+                    <p>Los <strong>metadatos</strong> describen otros datos (autor, idioma, fecha) para facilitar su clasificación y correcta interpretación.</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 6px;">Estructura de árbol de ejemplo:</h3>
+            <pre>&lt;libro codigo=&#34;L001&#34;&gt;
+  &lt;titulo&gt;Aprender XML&lt;/titulo&gt;
+  &lt;autores&gt;
+    &lt;autor&gt;Ana Martín&lt;/autor&gt;
+  &lt;/autores&gt;
+&lt;/libro&gt;</pre>
+
+            <h2>4. Evolución de los Lenguajes de Marcas</h2>
+            <p>La historia de las marcas evolucionó desde sistemas complejos hacia estándares especializados:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Lenguaje</th>
+                        <th>Año / Origen</th>
+                        <th>Propósito Principal</th>
+                        <th>Tratamiento de Errores</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>SGML</strong></td>
+                        <td>1986 (Metalenguaje)</td>
+                        <td>Marco amplio para definir lenguajes y DTDs complejas.</td>
+                        <td>Estricto según declaración.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HTML</strong></td>
+                        <td>Páginas Web</td>
+                        <td>Describir la estructura y enlaces de documentos web.</td>
+                        <td>Tolerante (el navegador se recupera de errores).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>XML</strong></td>
+                        <td>1998 (Simplificación de SGML)</td>
+                        <td>Representar e intercambiar información estructurada en árbol.</td>
+                        <td><strong>Fatal:</strong> un solo error detiene el proceso.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="callout" style="margin-top: 6px;">
+                <div class="callout-title">💡 Idea clave final</div>
+                <p>Mientras HTML utiliza un vocabulario cerrado y estándar para visualizar páginas web, XML permite diseñar vocabularios personalizados para intercambiar datos estructurados entre distintas aplicaciones de manera interoperable.</p>
+            </div>
+        </div>
+        <footer class="page-footer">
+            <span>Lenguajes de Marcas e Interoperabilidad</span>
+            <span>Página 2 de 2</span>
+        </footer>
+    </section>
+
+</div>
+
+<script data-bard-injected="true">
+(function() {
+  async function fetchFifeImageBlobUsingAlr(urlString) {
+    if (urlString.startsWith('blob:') || urlString.startsWith('data:')) {
+      throw new Error('Input URL is already a blob or data URL.');
+    }
+    var url = new URL(urlString, window.location.href);
+    url.searchParams.set('alr', 'yes');
+    for (var i = 0; i < 5; i++) {
+      var response = await fetch(url.toString(), {credentials: 'include'});
+      if (!response.ok) {
+        throw new Error('Fetch received not OK response: ' + response.status);
+      }
+      var contentType = response.headers.get('content-type');
+      if (!contentType || !contentType.startsWith('text/plain')) {
+        var blob = await response.blob();
+        if (blob.size > 0 && blob.type.startsWith('image/')) {
+          return blob;
+        }
+        throw new Error('Fetched blob is not a valid image.');
+      }
+      url = new URL(await response.text());
+    }
+    throw new Error('Exceeded maximum number of redirects.');
+  }
+
+  async function updateImageSourcesUsingAlr() {
+    var imgs = Array.from(document.querySelectorAll('img'));
+    await Promise.all(imgs.map(async function(img) {
+      if (img.src && img.src.includes('googleusercontent')) {
+        try {
+          var blob = await fetchFifeImageBlobUsingAlr(img.src);
+          img.src = URL.createObjectURL(blob);
+        } catch (e) {}
+      }
+    }));
+
+    var elements = document.querySelectorAll('[style*="googleusercontent"]');
+    var urlRegex = /url\((['"]?)(https?:\/\/.*?googleusercontent.*?)\1\)/;
+    await Promise.all(Array.from(elements).map(async function(el) {
+      var bg = el.style.backgroundImage;
+      var match = bg ? bg.match(urlRegex) : null;
+      if (match && match[2]) {
+        try {
+          var blob = await fetchFifeImageBlobUsingAlr(match[2]);
+          var blobUrl = URL.createObjectURL(blob);
+          el.style.backgroundImage = bg.replace(match[2], blobUrl);
+        } catch (e) {}
+      }
+    }));
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', updateImageSourcesUsingAlr);
+  } else {
+    updateImageSourcesUsingAlr();
+  }
+})();
+</script></body></html>
